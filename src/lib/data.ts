@@ -12,7 +12,7 @@ export const profile = {
   location: "Haldwani, Uttarakhand, India",
   email: "chandrakantbudhalakoti189@gmail.com",
   phone: "+91-8279633139",
-  resumeUrl: "/Chandra_Kant_Budhalakoti.pdf",
+  resumeUrl: "/Chandra_Kant_Budhalakoti_Java_React_Full_stack.pdf",
   // Kept within the 100-130 character SEO sweet spot.
   metaDescription:
     "Frontend Engineer building Vue, React & Next.js apps — AI products, enterprise dashboards, e-commerce and chatbots.",
@@ -20,7 +20,7 @@ export const profile = {
     "Frontend Engineer with 2.5 years of experience building production web applications in Vue.js, Nuxt, React, Next.js and TypeScript. I've shipped an AI product frontend, enterprise task and tenant management platforms, multilingual chatbot systems and customer-facing e-commerce storefronts — working across the stack from component architecture and state management to REST integration, SSR strategy and Dockerised Node services.",
   socials: {
     github: "https://github.com/ChandrakantBudhalakoti",
-    linkedin: "https://www.linkedin.com/in/chetanbudhalakoti/",
+    linkedin: "https://www.linkedin.com/in/chandrakantbudhalakoti/",
     x: "https://x.com/CBudhalakoti",
     instagram: "https://www.instagram.com/chetan_budhalakoti_/",
     facebook: "https://www.facebook.com/chetan.budhalakoti.189/",
